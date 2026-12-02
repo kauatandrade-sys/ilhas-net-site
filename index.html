@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="natal.css" />
+    <meta name="theme-color" content="#050B2B" />
     <script>
         try {
             if (sessionStorage.getItem('ilhasnetIntroSeen') === '1') {
@@ -87,14 +89,125 @@
                     </svg>
                 </div>
             </div>
+
+            <!-- ===== DECORAÇÃO DE NATAL (para remover após as festas: apague este bloco, o link natal.css e os itens marcados "natal") ===== -->
+            <div class="xmas" aria-hidden="true">
+                <!-- Fotos: Wikimedia Commons (créditos em natal-creditos.txt) -->
+                <!-- pisca-pisca (SVG, anima via natal.css) -->
+                <svg class="xmas-string" viewBox="0 0 470 230" aria-hidden="true" focusable="false">
+                    <defs>
+                        <radialGradient id="xmasBulbGlow">
+                            <stop offset="0" stop-color="#ffd978" stop-opacity=".55" />
+                            <stop offset=".45" stop-color="#ffc247" stop-opacity=".18" />
+                            <stop offset="1" stop-color="#ffc247" stop-opacity="0" />
+                        </radialGradient>
+                        <radialGradient id="xmasGlass" cx=".45" cy=".45" r=".7">
+                            <stop offset="0" stop-color="#fffdf2" />
+                            <stop offset=".45" stop-color="#ffe9a6" />
+                            <stop offset="1" stop-color="#e9a62c" />
+                        </radialGradient>
+                        <linearGradient id="xmasSocket" x1="0" x2="1">
+                            <stop offset="0" stop-color="#0b1f16" />
+                            <stop offset=".45" stop-color="#2c4a37" />
+                            <stop offset="1" stop-color="#0a1912" />
+                        </linearGradient>
+                    </defs>
+                    <path class="xmas-string-wire" d="M-20 50 Q110 215 250 140 Q350 88 480 -20" />
+                    <g class="xmas-bulb" transform="translate(21.9 96.7) rotate(6.4)" style="--d:2.60s;--o:0.00s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(74.9 137.7) rotate(19.7)" style="--d:3.50s;--o:-0.74s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(128.7 159.5) rotate(-4.5)" style="--d:4.40s;--o:-1.48s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(183.4 162.2) rotate(6.5)" style="--d:3.05s;--o:-2.22s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(236 146.9) rotate(-17.5)" style="--d:3.95s;--o:-2.96s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(291.2 117) rotate(-1.8)" style="--d:2.60s;--o:-3.70s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(339.3 86.4) rotate(-20.8)" style="--d:3.50s;--o:-0.37s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                    <g class="xmas-bulb" transform="translate(390.3 50.5) rotate(-3.7)" style="--d:4.40s;--o:-1.11s">
+                        <circle class="xmas-bulb-glow" cx="0" cy="21" r="24" fill="url(#xmasBulbGlow)" />
+                        <rect x="-4.2" y="0" width="8.4" height="10" rx="1.6" fill="url(#xmasSocket)" />
+                        <g class="xmas-bulb-lit">
+                            <path d="M-5 9.5C-7.6 15.5-5.4 24.5 0 31.5 5.4 24.5 7.6 15.5 5 9.5Z" fill="url(#xmasGlass)" />
+                            <ellipse cx="-2.1" cy="15" rx="1.3" ry="3.6" fill="#fff" opacity=".7" />
+                        </g>
+                    </g>
+                </svg>
+                <img class="xmas-bokeh" src="assets/images/natal/luzes-bokeh.webp" width="1000" height="667" alt="" decoding="async" fetchpriority="low" />
+                <img class="xmas-pine xmas-pine--top" src="assets/images/natal/pinheiro.webp" width="1000" height="879" alt="" decoding="async" fetchpriority="low" />
+                <div class="xmas-ornament xmas-ornament--blue">
+                    <img src="assets/images/natal/bola-azul.webp" width="520" height="594" alt="" decoding="async" fetchpriority="low" />
+                </div>
+                <div class="xmas-ornament xmas-ornament--gold">
+                    <img src="assets/images/natal/bola-dourada.webp" width="380" height="471" alt="" decoding="async" fetchpriority="low" />
+                </div>
+                <img class="xmas-pine xmas-pine--bottom" src="assets/images/natal/pinheiro-desfocado.webp" width="760" height="668" alt="" decoding="async" fetchpriority="low" />
+                <svg class="xmas-curve" viewBox="0 0 1440 140" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="xmasCurveGrad" x1="0" x2="1">
+                            <stop offset="0" stop-color="#FFD700" stop-opacity="0" />
+                            <stop offset=".25" stop-color="#FFD700" stop-opacity=".55" />
+                            <stop offset=".75" stop-color="#FFD700" stop-opacity=".55" />
+                            <stop offset="1" stop-color="#FFD700" stop-opacity="0" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M0,40 C320,40 520,120 760,118 C1000,116 1180,70 1440,36" />
+                </svg>
+            </div>
+            <!-- ===== FIM DECORAÇÃO DE NATAL ===== -->
         </div>
         <div class="container hero-content">
-            <span class="eyebrow hero-eyebrow">
+            <span class="eyebrow hero-eyebrow xmas-eyebrow"><!-- natal: texto original "Conectando o Pará · fibra óptica + TV" -->
                 <span class="eyebrow-dot"></span>
-                Conectando o Pará · fibra óptica + TV
+                Neste Natal, a gente se conecta
             </span>
             <h1 class="hero-title">
-                Diminuindo a distância<br />
+                <span class="xmas-hat-anchor">Diminuindo</span> a distância<br /><!-- natal: span do gorro -->
                 <span class="text-gold">entre as pessoas.</span>
             </h1>
             <p class="hero-subtitle">
@@ -266,29 +379,34 @@
                     </div>
                 </div>
             </div>
+
+            <!-- natal: faixa de agradecimento -->
+            <p class="xmas-thanks">Obrigado por estar sempre conectado!</p>
         </div>
     </section>
 
     <!-- LOGOS -->
-    <section class="trust">
-        <div class="container">
+    <section class="trust" aria-label="Cidades atendidas">
+        <div class="container trust-inner">
             <p class="trust-label">Atendendo cinco pontos estratégicos do Pará</p>
-            <div class="trust-logos">
-                <span>Mosqueiro</span>
-                <span>Santa Bárbara</span>
-                <span>Salvaterra</span>
-                <span>Soure</span>
-                <span>Acará</span>
-            </div>
+            <ol class="trust-cities">
+                <li><span class="trust-num">01</span>Mosqueiro</li>
+                <li><span class="trust-num">02</span>Santa Bárbara</li>
+                <li><span class="trust-num">03</span>Salvaterra</li>
+                <li><span class="trust-num">04</span>Soure</li>
+                <li><span class="trust-num">05</span>Acará</li>
+            </ol>
         </div>
     </section>
 
     <!-- LOCALIZAÇÕES -->
     <section class="plans" id="localizacoes">
         <div class="container">
-            <div class="section-head">
-                <span class="eyebrow"><span class="eyebrow-dot"></span>Nossas localizações</span>
-                <h2>Onde estamos.</h2>
+            <div class="section-head section-head--split">
+                <div>
+                    <span class="eyebrow eyebrow--ink"><span class="eyebrow-dot"></span>Nossas localizações</span>
+                    <h2>Onde estamos.</h2>
+                </div>
                 <p class="section-sub">Cinco unidades prontas para te atender, com infraestrutura de fibra óptica e TV digital.</p>
             </div>
 

@@ -1,0 +1,225 @@
+/* =========================================================
+   ILHAS NET — DECORAÇÃO DE NATAL (HERO)
+   Fotos reais recortadas (Wikimedia Commons), sem efeitos pesados.
+   Camada puramente decorativa: não altera os cards (.pcard).
+   Para remover após as festas: apague este arquivo, o <link> para
+   natal.css e o bloco .xmas / itens "natal" no index.html.
+   ========================================================= */
+
+/* ---------- Fundo: azul-marinho profundo, uma única luz central ---------- */
+/* O fundo fica na própria camada .hero-bg para que as fotos de luz
+   (mix-blend-mode: screen) se somem a ele. */
+.hero,
+.hero .hero-bg {
+    background:
+        radial-gradient(ellipse 60% 45% at 50% 34%, rgba(28, 44, 140, 0.45) 0%, transparent 72%),
+        linear-gradient(180deg, #040a2c 0%, #061043 50%, #050b33 100%);
+}
+.hero .hero-glow { opacity: 0.35; }
+/* As ondas douradas animadas descansam durante o Natal (a curva assume o papel) */
+.hero .hero-waves { display: none; }
+
+.hero-title { text-wrap: balance; }
+
+/* Camada da decoração: nunca recebe cliques */
+.xmas {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    user-select: none;
+}
+.xmas img {
+    position: absolute;
+    display: block;
+    max-width: none;
+    height: auto;
+}
+
+/* ---------- Luzes (fotografia, somada à luz do fundo) ---------- */
+.xmas-bokeh { mix-blend-mode: screen; }
+
+/* ---------- Pisca-pisca (canto superior esquerdo) ---------- */
+.xmas-string {
+    position: absolute;
+    top: 62px;
+    left: -10px;
+    width: clamp(260px, 24vw, 400px);
+    height: auto;
+    max-width: none;
+    overflow: visible;
+}
+.xmas-string-wire {
+    fill: none;
+    stroke: #0c1220;
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+.xmas-bulb-lit,
+.xmas-bulb-glow {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: xmas-bulb var(--d, 3s) ease-in-out var(--o, 0s) infinite;
+}
+.xmas-bulb-glow { animation-name: xmas-bulb-glow; }
+@keyframes xmas-bulb {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .38; }
+}
+@keyframes xmas-bulb-glow {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: .15; transform: scale(.8); }
+}
+.xmas-bokeh {
+    right: -4vw;
+    bottom: -6%;
+    width: clamp(320px, 40vw, 640px);
+    opacity: 0.9;
+    -webkit-mask-image: radial-gradient(closest-side, #000 35%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 35%, transparent 100%);
+}
+
+/* ---------- Galhos de pinheiro ---------- */
+/* canto superior direito: base fora da tela, ponta descendo para a esquerda */
+.xmas-pine--top {
+    top: 20px;
+    right: -15vw;
+    width: clamp(340px, 40vw, 660px);
+    transform: rotate(-14deg);
+}
+/* canto inferior esquerdo: primeiro plano, levemente desfocado */
+.xmas-pine--bottom {
+    bottom: -70px;
+    left: -12vw;
+    width: clamp(300px, 32vw, 520px);
+    transform: scaleX(-1) rotate(-24deg);
+    opacity: 0.95;
+}
+
+/* ---------- Bolas penduradas ---------- */
+.xmas-ornament {
+    position: absolute;
+    transform-origin: 50% 0;
+}
+.xmas-ornament::before {          /* fio */
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 100%;
+    width: 1px;
+    height: var(--fio);
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, rgba(232, 201, 106, 0) 0%, rgba(232, 201, 106, .7) 30%);
+}
+.xmas-ornament img {
+    position: static;
+    width: 100%;
+    filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .45));
+}
+
+.xmas-ornament--blue {
+    --fio: 150px;
+    top: 210px;
+    right: clamp(28px, 6.5vw, 110px);
+    width: clamp(78px, 7.6vw, 124px);
+    animation: xmas-swing 7s ease-in-out infinite;
+}
+.xmas-ornament--gold {
+    --fio: 70px;
+    top: 150px;
+    right: clamp(110px, 15vw, 250px);
+    width: clamp(46px, 4.2vw, 70px);
+    animation: xmas-swing 8s ease-in-out -2.5s infinite;
+}
+@keyframes xmas-swing {
+    0%, 100% { transform: rotate(1.4deg); }
+    50% { transform: rotate(-1.4deg); }
+}
+
+/* ---------- Curva dourada inferior: uma linha fina, sem brilho ---------- */
+.xmas-curve {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: clamp(60px, 8vw, 120px);
+    max-width: none;
+}
+.xmas-curve path {
+    fill: none;
+    stroke: url(#xmasCurveGrad);
+    stroke-width: 1.5;
+    vector-effect: non-scaling-stroke;
+}
+
+/* ---------- Texto natalino ---------- */
+.xmas-eyebrow {
+    font-weight: 600;
+    justify-content: center;
+}
+
+/* Faixa de agradecimento: filetes dourados finos no lugar de ícones */
+.xmas-thanks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.1rem;
+    margin: 1.75rem auto 0;
+    color: var(--color-gold);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-align: center;
+}
+.xmas-thanks::before,
+.xmas-thanks::after {
+    content: '';
+    flex: 0 0 clamp(28px, 6vw, 72px);
+    height: 1px;
+}
+.xmas-thanks::before { background: linear-gradient(90deg, transparent, rgba(255, 215, 0, .7)); }
+.xmas-thanks::after  { background: linear-gradient(90deg, rgba(255, 215, 0, .7), transparent); }
+
+/* ---------- Gorro de Papai Noel sobre o "D" do título ---------- */
+.xmas-hat-anchor { position: relative; display: inline-block; }
+.xmas-hat-anchor::before {
+    content: '';
+    position: absolute;
+    left: -0.28em;
+    top: -0.3em;
+    width: 0.96em;
+    aspect-ratio: 360 / 305;
+    background: url('assets/images/natal/gorro.webp') no-repeat center / contain;
+    transform: rotate(-24deg);
+    filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .35));
+    pointer-events: none;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 960px) {
+    .xmas-ornament--gold { display: none; }
+    .xmas-ornament--blue { top: 150px; --fio: 90px; }
+    .xmas-pine--top { right: -26vw; width: 420px; }
+    .xmas-pine--bottom { left: -24vw; width: 380px; }
+}
+
+/* ---------- Celular: três elementos, menores, nos cantos ---------- */
+@media (max-width: 600px) {
+    /* o menu fixo tem ~105px de altura no celular */
+    .xmas-string { top: 72px; left: -50px; width: 230px; }
+    .xmas-pine--top { top: 70px; right: -140px; width: 230px; opacity: .8; }
+    .xmas-ornament--blue { top: 150px; right: 16px; width: 44px; --fio: 44px; }
+    .xmas .xmas-pine--bottom { display: none; }
+    .xmas-bokeh { width: 240px; right: -100px; bottom: -40px; opacity: .45; }
+    .xmas-eyebrow { letter-spacing: 0.12em; font-size: 0.68rem; flex-wrap: nowrap; gap: 0.4rem; }
+    .xmas-thanks { letter-spacing: 0.14em; font-size: 0.7rem; gap: 0.7rem; padding: 0 1rem; text-wrap: balance; }
+    .xmas-thanks::before,
+    .xmas-thanks::after { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .xmas-ornament,
+    .xmas-bulb-lit,
+    .xmas-bulb-glow { animation: none; }
+}
