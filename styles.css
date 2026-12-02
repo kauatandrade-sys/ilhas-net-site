@@ -904,7 +904,6 @@ h1, h2, h3, h4 {
 }
 
 /* TRUST BAR */
-/* Faixa de cidades: rótulo à esquerda, cidades numeradas em colunas com filetes */
 .trust {
     padding: 2.75rem 0;
     background: var(--color-white);
@@ -952,7 +951,6 @@ h1, h2, h3, h4 {
     color: rgba(0, 0, 108, 0.5);
 }
 
-/* Cabeçalho de seção dividido: título à esquerda, texto de apoio à direita */
 .section-head--split {
     display: grid;
     grid-template-columns: 1fr minmax(0, 420px);
